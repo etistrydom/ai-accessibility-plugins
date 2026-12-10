@@ -1,0 +1,21 @@
+{
+  "name": "reply-settings",
+  "displayName": "Reply Settings",
+  "version": "1.0.0",
+  "description": "Always-active reply rules that make each reply easier to read: answer first, short full sentences, plain words, each new term explained. For readers who find long or dense replies hard to follow.",
+  "author": {
+    "name": "etistrydom",
+    "url": "https://github.com/etistrydom"
+  },
+  "homepage": "https://github.com/etistrydom/ai-accessibility-plugins",
+  "repository": "https://github.com/etistrydom/ai-accessibility-plugins",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "plain-language",
+    "readability",
+    "adhd",
+    "autism",
+    "dyslexia"
+  ]
+}

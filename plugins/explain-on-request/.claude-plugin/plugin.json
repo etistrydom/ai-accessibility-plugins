@@ -1,0 +1,19 @@
+{
+  "name": "explain-on-request",
+  "displayName": "Explain on Request",
+  "version": "1.0.0",
+  "description": "Two skills that act only when the person asks: a worked example before the general rule, and a check of understanding.",
+  "author": {
+    "name": "etistrydom",
+    "url": "https://github.com/etistrydom"
+  },
+  "homepage": "https://github.com/etistrydom/ai-accessibility-plugins",
+  "repository": "https://github.com/etistrydom/ai-accessibility-plugins",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "learning",
+    "worked-example",
+    "understanding"
+  ]
+}

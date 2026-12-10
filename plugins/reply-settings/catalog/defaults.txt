@@ -1,0 +1,24 @@
+# The default settings of the reply-settings plugin.
+# One id on each line. An id is the name of a file in this folder, with no ".md".
+# The id "reminder" has no file. It turns on the one-line reminder with each prompt.
+answer-first
+no-filler
+short-full-sentences-20-25
+simple-sentence-form
+plain-words
+explain-terms-first-use
+no-idioms
+numbered-steps-one-at-a-time
+one-name
+repeat-name-unclear
+no-assumed-knowledge
+cause-before-effect
+one-example
+mark-important
+few-options
+one-question-ask-first
+tone-plain
+length-short
+main-point-again
+btw-hint
+reminder

@@ -1,0 +1,2 @@
+# Settings that work in Claude Code only. The export for a different assistant leaves these out.
+btw-hint

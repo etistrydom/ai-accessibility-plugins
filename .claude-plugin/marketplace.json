@@ -1,0 +1,48 @@
+{
+  "name": "ai-accessibility",
+  "owner": {
+    "name": "etistrydom",
+    "url": "https://github.com/etistrydom"
+  },
+  "description": "Plugins that make the replies of an AI assistant easier to read and understand.",
+  "plugins": [
+    {
+      "name": "reply-settings",
+      "source": "./plugins/reply-settings",
+      "displayName": "Reply Settings",
+      "description": "Always-active reply rules that make each reply easier to read: answer first, short full sentences, plain words, each new term explained. For readers who find long or dense replies hard to follow.",
+      "author": {
+        "name": "etistrydom"
+      },
+      "homepage": "https://github.com/etistrydom/ai-accessibility-plugins",
+      "repository": "https://github.com/etistrydom/ai-accessibility-plugins",
+      "license": "MIT",
+      "keywords": [
+        "accessibility",
+        "plain-language",
+        "readability",
+        "adhd",
+        "autism",
+        "dyslexia"
+      ]
+    },
+    {
+      "name": "explain-on-request",
+      "source": "./plugins/explain-on-request",
+      "displayName": "Explain on Request",
+      "description": "Two skills that act only when the person asks: a worked example before the general rule, and a check of understanding.",
+      "author": {
+        "name": "etistrydom"
+      },
+      "homepage": "https://github.com/etistrydom/ai-accessibility-plugins",
+      "repository": "https://github.com/etistrydom/ai-accessibility-plugins",
+      "license": "MIT",
+      "keywords": [
+        "accessibility",
+        "learning",
+        "worked-example",
+        "understanding"
+      ]
+    }
+  ]
+}
